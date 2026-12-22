@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Sales Strategy & Operations Analytics Platform"""
+"""Market Strategy & Resource Allocation Analytics Platform"""
 import streamlit as st
 import pandas as pd
 import numpy as np

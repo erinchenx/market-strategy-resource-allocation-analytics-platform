@@ -1,6 +1,6 @@
 # 市场战略及资源配置分析平台
 
-> **Sales Strategy & Operations Analytics Platform** — 面向金融类企业管理层的分析平台
+> **Market Strategy & Resource Allocation Analytics Platform** —面向金融企业的经营决策分析平台
 
 此平台整合公司营收、部门经营数据与地方财政及债券市场数据，围绕“打哪里→怎么打→谁去打→子弹消耗”四层决策链，构建了市场版图概览、省域攻守战略分析、成交模式分析、市场人员作战画像及部门人效分析等核心板块，为管理层的战略制定与资源配置提供数据支撑。
 
@@ -138,7 +138,7 @@ A sales strategy and operations analytics platform for financial enterprises. Th
 │       └── 进阶版：人员的综合战场偏好指数及每个象限的业绩贡献等等
 │         ├── 按人员过滤业务分布，选择全部（所有人员）后显示全司所有人员的人才画像。
 │         └── 按人员过滤业务分布，选择人员后图表显示该人员业绩所在的省份，并显示该人员的综合战场偏好指数。
-└── 模块二：部门人效分析     
+└── 模块二：部门人效分析
     ├── 1. 部门效能总览                       部门KPI动态追踪，对标 2% 获客成本率红线
     ├── 2. 人员业绩与费用对比                  部门内所有市场人员横向对比柱状图 + 明细表
     ├── 3. 合作关系分析                       业绩贡献 / 费用分摊 / 超支 / 获客成本率
@@ -348,7 +348,7 @@ source venv/bin/activate
 pip install -r requirements.txt
 
 # 启动 (选其一)
-# 方法 1 
+# 方法 1
 streamlit run main.py
 # 方法 2
 python -m streamlit run main.py
